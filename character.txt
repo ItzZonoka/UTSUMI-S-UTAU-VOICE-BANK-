@@ -1,0 +1,4 @@
+name=ç‚íJÉEÉcÉ~CV1.0ROMAJI
+image=icon.bmp
+sample=sample.wav
+web=https://youtube.com/@itz_zonoka?si=DW__bay2QJ6q4wvG
